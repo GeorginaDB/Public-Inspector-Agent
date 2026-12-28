@@ -26,6 +26,7 @@ on:
 
 jobs:
   deploy_and_test_staging:
+    if: ${{ vars.GCP_PROJECT_NUMBER != '' }}
     runs-on: ubuntu-latest
     permissions:
       contents: 'read'

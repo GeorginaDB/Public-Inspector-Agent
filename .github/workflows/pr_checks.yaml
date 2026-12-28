@@ -26,6 +26,7 @@ on:
 
 jobs:
   test:
+    if: ${{ vars.GCP_PROJECT_NUMBER != '' }}
     runs-on: ubuntu-latest
     permissions:
       contents: 'read'
