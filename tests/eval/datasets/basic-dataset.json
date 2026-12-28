@@ -1,0 +1,67 @@
+{
+  "eval_cases": [
+    {
+      "eval_case_id": "stored_and_latest_check",
+      "prompt": {
+        "role": "user",
+        "parts": [
+          {
+            "text": "Check if there are any stored tenders or new Boletín Oficial PBA updates."
+          }
+        ]
+      },
+      "reference": {
+        "response": {
+          "role": "model",
+          "parts": [
+            {
+              "text": "A structured report separating Boletín Oficial PBA status from public web search findings with cited URLs and no fabricated tender IDs."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "eval_case_id": "ballistic_specs_query",
+      "prompt": {
+        "role": "user",
+        "parts": [
+          {
+            "text": "Find any provincial security ministry tenders mentioning RB3 or RB4 ballistic vests, helmets, or armored patrol vehicles with aramid or UHMWPE specs."
+          }
+        ]
+      },
+      "reference": {
+        "response": {
+          "role": "model",
+          "parts": [
+            {
+              "text": "A structured summary of matching ballistic armor or vehicle up-armoring tenders with protection levels, material specs, and source URLs."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "eval_case_id": "past_bulletin_date_lookup",
+      "prompt": {
+        "role": "user",
+        "parts": [
+          {
+            "text": "Check the Boletín Oficial PBA for 2026-12-18 for any body armor or vehicle up-armoring tenders."
+          }
+        ]
+      },
+      "reference": {
+        "response": {
+          "role": "model",
+          "parts": [
+            {
+              "text": "Boletín Oficial PBA lookup results for 2026-12-18, including manual ediciones-anteriores instructions if the archive PDF cannot be fetched automatically, plus cited web findings."
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

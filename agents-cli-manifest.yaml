@@ -1,0 +1,21 @@
+name: public-inspector
+acli_version: 1.19.0
+agent_directory: app
+region: us-east1
+base_template: adk_python
+generated_at: '2026-12-23T23:25:12.230208+00:00'
+language: python
+framework: google-adk
+create_params:
+  root_agent_name: public_inspector
+  app_name: app
+  deployment_target: cloud_run
+  session_type: in_memory
+  cicd_runner: github_actions
+  is_a2a: true
+  agent_gateway: false
+  agent_guidance_filename: GEMINI.md
+  agent_runtime:
+    identity_default: agent_identity
+  cloud_run:
+    identity_default: agent_identity
